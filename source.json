@@ -1,0 +1,38 @@
+{
+  "name": "uRP Releases",
+  "identifier": "com.urp.app.source",
+  "subtitle": "Update resmi uRP Native iOS",
+  "description": "Channel rilis publik untuk update 1-tap uRP Native iOS di AltStore dan SideStore.",
+  "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
+  "apps": [
+    {
+      "name": "uRP",
+      "bundleIdentifier": "com.urp.app",
+      "developerName": "uRP",
+      "subtitle": "Catat keuangan harian cepat & privat",
+      "localizedDescription": "uRP Native iOS dengan E2EE sync, custom card morph 120Hz, tema Dark/White/Cream, printer struk thermal, dan scan struk Vision OCR.",
+      "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
+      "tintColor": "#141416",
+      "category": "finance",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "92",
+          "date": "2026-12-27T09:52:38Z",
+          "localizedDescription": "Build 92: Multi-item Shopee OCR, Dark/White/Cream themes, 120Hz thermal receipt & morph",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.0-b92/uRP.ipa",
+          "size": 6613624,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Untuk memindai struk transaksi dengan kamera.",
+          "NSPhotoLibraryUsageDescription": "Untuk memilih foto struk transaksi dari galeri."
+        }
+      }
+    }
+  ],
+  "news": []
+}
