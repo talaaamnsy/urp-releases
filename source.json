@@ -15,12 +15,21 @@
       "tintColor": "141416",
       "category": "utilities",
       "version": "2.0.0",
-      "versionDate": "2026-12-27T09:55:53Z",
-      "versionDescription": "Build 92: Multi-item Shopee OCR, Dark/White/Cream themes, 120Hz thermal receipt & morph",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.0-b92/uRP.ipa",
-      "size": 6613624,
+      "versionDate": "2026-12-27T10:16:49Z",
+      "versionDescription": "Build 93: Direct Camera/Gallery picker, Gemini 2.5 Flash Vision, filter status bar 5G, tanggal pendek",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.0-b93/uRP.ipa",
+      "size": 6649701,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "93",
+          "date": "2026-12-27T10:16:49Z",
+          "localizedDescription": "Build 93: Direct Camera/Gallery picker, Gemini 2.5 Flash Vision, filter status bar 5G, tanggal pendek",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.0-b93/uRP.ipa",
+          "size": 6649701,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.0",
           "buildVersion": "92",
