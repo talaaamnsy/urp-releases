@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.98",
-      "versionDate": "2026-12-27T18:58:43Z",
-      "versionDescription": "v2.0.98 — Liquid Glass Menu 100% iOS 27 (rim halus + morph nyatu dari tombol + drag-to-select haptic)",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.98-b98/uRP.ipa",
-      "size": 6832345,
+      "version": "2.0.99",
+      "versionDate": "2026-12-27T19:02:39Z",
+      "versionDescription": "v2.0.99 — Posisi menu Liquid Glass rapi di bawah tombol (tanpa nutupin tombol Kamera/Filter/Bulan)",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.99-b99/uRP.ipa",
+      "size": 6832228,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.99",
+          "buildVersion": "99",
+          "date": "2026-12-27T19:02:39Z",
+          "localizedDescription": "v2.0.99 — Posisi menu Liquid Glass rapi di bawah tombol (tanpa nutupin tombol Kamera/Filter/Bulan)",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.99-b99/uRP.ipa",
+          "size": 6832228,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.98",
           "buildVersion": "98",
