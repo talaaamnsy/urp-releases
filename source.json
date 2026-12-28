@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.100",
-      "versionDate": "2026-12-28T02:48:54Z",
-      "versionDescription": "v2.0.100 — Blur frosted gaya Worthful + tetap pakai morph & drag-to-select smooth iOS 27",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.100-b100/uRP.ipa",
-      "size": 6831323,
+      "version": "2.0.101",
+      "versionDate": "2026-12-28T02:52:30Z",
+      "versionDescription": "v2.0.101 — Toolbar bawah Struk Bulanan (Tutup · Ganti Bulan · Simpan PNG) dengan blur frosted charcoal Worthful",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.101-b101/uRP.ipa",
+      "size": 6838957,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.101",
+          "buildVersion": "101",
+          "date": "2026-12-28T02:52:30Z",
+          "localizedDescription": "v2.0.101 — Toolbar bawah Struk Bulanan (Tutup · Ganti Bulan · Simpan PNG) dengan blur frosted charcoal Worthful",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.101-b101/uRP.ipa",
+          "size": 6838957,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.100",
           "buildVersion": "100",
