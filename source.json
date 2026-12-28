@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.106",
-      "versionDate": "2026-12-28T05:59:56Z",
-      "versionDescription": "v2.0.106 — Struk Bulanan tampilkan Dompet Teraktif + audio printer thermal lebih jelas & realistis",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.106-b106/uRP.ipa",
-      "size": 6880430,
+      "version": "2.0.107",
+      "versionDate": "2026-12-28T06:04:06Z",
+      "versionDescription": "v2.0.107 — Audio struk diperhalus (soft ASMR paper glide, sobek lembut & stempel halus)",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.107-b107/uRP.ipa",
+      "size": 6879799,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.107",
+          "buildVersion": "107",
+          "date": "2026-12-28T06:04:06Z",
+          "localizedDescription": "v2.0.107 — Audio struk diperhalus (soft ASMR paper glide, sobek lembut & stempel halus)",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.107-b107/uRP.ipa",
+          "size": 6879799,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.106",
           "buildVersion": "106",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.98 — Liquid Glass Menu 100% iOS 27 (rim halus + morph nyatu dari tombol + drag-to-select haptic)",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.98-b98/uRP.ipa",
           "size": 6832345,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.97",
-          "buildVersion": "97",
-          "date": "2026-12-27T18:46:43Z",
-          "localizedDescription": "v2.0.97 — Menu Optical Liquid Glass + Liquid Droplet Bump (iOS 18–27) + Transaksi Terbaru 1:1 PWA",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.97-b97/uRP.ipa",
-          "size": 6806123,
           "minOSVersion": "17.0"
         }
       ]
