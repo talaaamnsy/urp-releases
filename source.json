@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.105",
-      "versionDate": "2026-12-28T05:54:53Z",
-      "versionDescription": "v2.0.105 — Animasi struk keluar lebih halus 120Hz + suara printer thermal, sobek kertas & stempel",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.105-b105/uRP.ipa",
-      "size": 6877167,
+      "version": "2.0.106",
+      "versionDate": "2026-12-28T05:59:56Z",
+      "versionDescription": "v2.0.106 — Struk Bulanan tampilkan Dompet Teraktif + audio printer thermal lebih jelas & realistis",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.106-b106/uRP.ipa",
+      "size": 6880430,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.106",
+          "buildVersion": "106",
+          "date": "2026-12-28T05:59:56Z",
+          "localizedDescription": "v2.0.106 — Struk Bulanan tampilkan Dompet Teraktif + audio printer thermal lebih jelas & realistis",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.106-b106/uRP.ipa",
+          "size": 6880430,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.105",
           "buildVersion": "105",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.97 — Menu Optical Liquid Glass + Liquid Droplet Bump (iOS 18–27) + Transaksi Terbaru 1:1 PWA",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.97-b97/uRP.ipa",
           "size": 6806123,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.96",
-          "buildVersion": "96",
-          "date": "2026-12-27T17:35:03Z",
-          "localizedDescription": "v2.0.96 — Ruang Konfirmasi Struk terpisah (Item A/B/C + kategori per item) & AI split multi-barang",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.96-b96/uRP.ipa",
-          "size": 6755473,
           "minOSVersion": "17.0"
         }
       ]
