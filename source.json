@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.102",
-      "versionDate": "2026-12-28T03:07:18Z",
-      "versionDescription": "v2.0.102 — Struk Bulanan 100% totalitas (maskot uRP, persona, QTY/%, sorotan catatan, ringkasan lengkap, stempel TERCATAT)",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.102-b102/uRP.ipa",
-      "size": 6865354,
+      "version": "2.0.103",
+      "versionDate": "2026-12-28T05:48:06Z",
+      "versionDescription": "v2.0.103 — Struk Bulanan pas 1 layar (tanpa scroll) + maskot ekspresif 5 mood sesuai kondisi keuangan",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.103-b103/uRP.ipa",
+      "size": 6871537,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.103",
+          "buildVersion": "103",
+          "date": "2026-12-28T05:48:06Z",
+          "localizedDescription": "v2.0.103 — Struk Bulanan pas 1 layar (tanpa scroll) + maskot ekspresif 5 mood sesuai kondisi keuangan",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.103-b103/uRP.ipa",
+          "size": 6871537,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.102",
           "buildVersion": "102",
@@ -100,15 +109,6 @@
           "localizedDescription": "Scan struk pakai backend Cloudflare (tanpa API key di app) + scaling scrollshot tajam 1080x2560 + fallback Vision OCR offline",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.0-b94/uRP.ipa",
           "size": 6628431,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.0",
-          "buildVersion": "93",
-          "date": "2026-12-27T10:16:49Z",
-          "localizedDescription": "Build 93: Direct Camera/Gallery picker, Gemini 2.5 Flash Vision, filter status bar 5G, tanggal pendek",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.0-b93/uRP.ipa",
-          "size": 6649701,
           "minOSVersion": "17.0"
         }
       ]
