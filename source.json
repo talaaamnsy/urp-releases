@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.104",
-      "versionDate": "2026-12-28T05:52:08Z",
-      "versionDescription": "v2.0.104 — Maskot struk 100% bentuk asli uRP (Ivory-Blue Card-Sleeve) dengan 5 ekspresi resmi",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.104-b104/uRP.ipa",
-      "size": 6872802,
+      "version": "2.0.105",
+      "versionDate": "2026-12-28T05:54:53Z",
+      "versionDescription": "v2.0.105 — Animasi struk keluar lebih halus 120Hz + suara printer thermal, sobek kertas & stempel",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.105-b105/uRP.ipa",
+      "size": 6877167,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.105",
+          "buildVersion": "105",
+          "date": "2026-12-28T05:54:53Z",
+          "localizedDescription": "v2.0.105 — Animasi struk keluar lebih halus 120Hz + suara printer thermal, sobek kertas & stempel",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.105-b105/uRP.ipa",
+          "size": 6877167,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.104",
           "buildVersion": "104",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.96 — Ruang Konfirmasi Struk terpisah (Item A/B/C + kategori per item) & AI split multi-barang",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.96-b96/uRP.ipa",
           "size": 6755473,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.0",
-          "buildVersion": "95",
-          "date": "2026-12-27T10:50:52Z",
-          "localizedDescription": "Scan struk AI aktif live via Cloudflare Production (urp-9i3.pages.dev) — Gemini Flash multi-item & scrollshot",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.0-b95/uRP.ipa",
-          "size": 6628498,
           "minOSVersion": "17.0"
         }
       ]
