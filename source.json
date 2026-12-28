@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.109",
-      "versionDate": "2026-12-28T23:37:15Z",
-      "versionDescription": "v2.0.109-b109: AI belajar kategori dari koreksi struk (on-device SQLite), URPFrostedMenu seragam di form struk/manual & long-press transaksi (Edit/Duplikat/Hapus), dan versi aplikasi dinamis di Pengaturan.",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.109-b109/uRP.ipa",
-      "size": 6914508,
+      "version": "2.0.110",
+      "versionDate": "2026-12-28T23:48:31Z",
+      "versionDescription": "v2.0.110-b110: Deteksi diskon/ongkir/pajak/biaya + rekonsiliasi prorata Harga Bersih vs Harga Asli, dan semua foto/kamera struk otomatis buka Konfirmasi Struk (tidak masuk input manual).",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.110-b110/uRP.ipa",
+      "size": 6938293,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.110",
+          "buildVersion": "110",
+          "date": "2026-12-28T23:48:31Z",
+          "localizedDescription": "v2.0.110-b110: Deteksi diskon/ongkir/pajak/biaya + rekonsiliasi prorata Harga Bersih vs Harga Asli, dan semua foto/kamera struk otomatis buka Konfirmasi Struk (tidak masuk input manual).",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.110-b110/uRP.ipa",
+          "size": 6938293,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.109",
           "buildVersion": "109",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.101 — Toolbar bawah Struk Bulanan (Tutup · Ganti Bulan · Simpan PNG) dengan blur frosted charcoal Worthful",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.101-b101/uRP.ipa",
           "size": 6838957,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.100",
-          "buildVersion": "100",
-          "date": "2026-12-28T02:48:54Z",
-          "localizedDescription": "v2.0.100 — Blur frosted gaya Worthful + tetap pakai morph & drag-to-select smooth iOS 27",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.100-b100/uRP.ipa",
-          "size": 6831323,
           "minOSVersion": "17.0"
         }
       ]
