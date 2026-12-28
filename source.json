@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.110",
-      "versionDate": "2026-12-28T23:48:31Z",
-      "versionDescription": "v2.0.110-b110: Deteksi diskon/ongkir/pajak/biaya + rekonsiliasi prorata Harga Bersih vs Harga Asli, dan semua foto/kamera struk otomatis buka Konfirmasi Struk (tidak masuk input manual).",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.110-b110/uRP.ipa",
-      "size": 6938293,
+      "version": "2.0.111",
+      "versionDate": "2026-12-28T23:54:19Z",
+      "versionDescription": "v2.0.111-b111: Samakan jarak vertikal kartu dompet ke sheet Ringkasan Keuangan & treemap dengan PWA (38pt).",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.111-b111/uRP.ipa",
+      "size": 6938290,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.111",
+          "buildVersion": "111",
+          "date": "2026-12-28T23:54:19Z",
+          "localizedDescription": "v2.0.111-b111: Samakan jarak vertikal kartu dompet ke sheet Ringkasan Keuangan & treemap dengan PWA (38pt).",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.111-b111/uRP.ipa",
+          "size": 6938290,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.110",
           "buildVersion": "110",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.102 — Struk Bulanan 100% totalitas (maskot uRP, persona, QTY/%, sorotan catatan, ringkasan lengkap, stempel TERCATAT)",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.102-b102/uRP.ipa",
           "size": 6865354,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.101",
-          "buildVersion": "101",
-          "date": "2026-12-28T02:52:30Z",
-          "localizedDescription": "v2.0.101 — Toolbar bawah Struk Bulanan (Tutup · Ganti Bulan · Simpan PNG) dengan blur frosted charcoal Worthful",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.101-b101/uRP.ipa",
-          "size": 6838957,
           "minOSVersion": "17.0"
         }
       ]
