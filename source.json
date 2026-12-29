@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.116",
-      "versionDate": "2026-12-29T00:57:24Z",
-      "versionDescription": "v2.0.116-b116: Onboarding Interview versi Apple HIG murni (OLED black, iOS Inset Grouped tanpa stroke border, native wheel & segmented picker, Apple Wallet hero + circular skin dots, Display & Brightness theme preview, slider limit sheet).",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.116-b116/uRP.ipa",
-      "size": 7213608,
+      "version": "2.0.117",
+      "versionDate": "2026-12-29T01:27:42Z",
+      "versionDescription": "v2.0.117-b117: Onboarding Interview Worthful Editorial (1 fokus per layar lega, monochrome obsidian + white pill CTA, maskot squash-and-stretch ngintip di atas hero card, floating frosted pills).",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.117-b117/uRP.ipa",
+      "size": 7200817,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.117",
+          "buildVersion": "117",
+          "date": "2026-12-29T01:27:42Z",
+          "localizedDescription": "v2.0.117-b117: Onboarding Interview Worthful Editorial (1 fokus per layar lega, monochrome obsidian + white pill CTA, maskot squash-and-stretch ngintip di atas hero card, floating frosted pills).",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.117-b117/uRP.ipa",
+          "size": 7200817,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.116",
           "buildVersion": "116",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.108 — Struk keluar pelan dari 0% (constant-speed thermal roller) + delay sinkron setelah sheet terbuka",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.108-b108/uRP.ipa",
           "size": 6881717,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.107",
-          "buildVersion": "107",
-          "date": "2026-12-28T06:04:06Z",
-          "localizedDescription": "v2.0.107 — Audio struk diperhalus (soft ASMR paper glide, sobek lembut & stempel halus)",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.107-b107/uRP.ipa",
-          "size": 6879799,
           "minOSVersion": "17.0"
         }
       ]
