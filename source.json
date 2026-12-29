@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.113",
-      "versionDate": "2026-12-29T00:41:07Z",
-      "versionDescription": "v2.0.113-b113: Onboarding Interview 6 langkah dengan morph maskot, 34 dompet Indonesia + skin kartu, 30 kategori + custom ketik, 12 tagihan rutin, dan limitasi bulanan per kategori.",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.113-b113/uRP.ipa",
-      "size": 7173003,
+      "version": "2.0.114",
+      "versionDate": "2026-12-29T00:45:29Z",
+      "versionDescription": "v2.0.114-b114: Upgrade morph maskot onboarding Worthful-style (tengah 84pt Step 1 -> kiri atas 54pt Step 2-5 -> tengah 78pt .payday Step 6) dengan idle float & kedip natural.",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.114-b114/uRP.ipa",
+      "size": 7178521,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.114",
+          "buildVersion": "114",
+          "date": "2026-12-29T00:45:29Z",
+          "localizedDescription": "v2.0.114-b114: Upgrade morph maskot onboarding Worthful-style (tengah 84pt Step 1 -> kiri atas 54pt Step 2-5 -> tengah 78pt .payday Step 6) dengan idle float & kedip natural.",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.114-b114/uRP.ipa",
+          "size": 7178521,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.113",
           "buildVersion": "113",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.105 — Animasi struk keluar lebih halus 120Hz + suara printer thermal, sobek kertas & stempel",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.105-b105/uRP.ipa",
           "size": 6877167,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.104",
-          "buildVersion": "104",
-          "date": "2026-12-28T05:52:08Z",
-          "localizedDescription": "v2.0.104 — Maskot struk 100% bentuk asli uRP (Ivory-Blue Card-Sleeve) dengan 5 ekspresi resmi",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.104-b104/uRP.ipa",
-          "size": 6872802,
           "minOSVersion": "17.0"
         }
       ]
