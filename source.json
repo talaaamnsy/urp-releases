@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.117",
-      "versionDate": "2026-12-29T01:27:42Z",
-      "versionDescription": "v2.0.117-b117: Onboarding Interview Worthful Editorial (1 fokus per layar lega, monochrome obsidian + white pill CTA, maskot squash-and-stretch ngintip di atas hero card, floating frosted pills).",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.117-b117/uRP.ipa",
-      "size": 7200817,
+      "version": "2.0.118",
+      "versionDate": "2026-12-29T01:34:00Z",
+      "versionDescription": "v2.0.118-b118: Maskot onboarding selektif ala Worthful (hanya tampil di Step 1, Step 3 ngintip di atas kartu, dan Step 6 finale; Step 2, 4, 5 bersih fokus ke pilihan).",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.118-b118/uRP.ipa",
+      "size": 7200227,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.118",
+          "buildVersion": "118",
+          "date": "2026-12-29T01:34:00Z",
+          "localizedDescription": "v2.0.118-b118: Maskot onboarding selektif ala Worthful (hanya tampil di Step 1, Step 3 ngintip di atas kartu, dan Step 6 finale; Step 2, 4, 5 bersih fokus ke pilihan).",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.118-b118/uRP.ipa",
+          "size": 7200227,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.117",
           "buildVersion": "117",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.109-b109: AI belajar kategori dari koreksi struk (on-device SQLite), URPFrostedMenu seragam di form struk/manual & long-press transaksi (Edit/Duplikat/Hapus), dan versi aplikasi dinamis di Pengaturan.",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.109-b109/uRP.ipa",
           "size": 6914508,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.108",
-          "buildVersion": "108",
-          "date": "2026-12-28T06:07:03Z",
-          "localizedDescription": "v2.0.108 — Struk keluar pelan dari 0% (constant-speed thermal roller) + delay sinkron setelah sheet terbuka",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.108-b108/uRP.ipa",
-          "size": 6881717,
           "minOSVersion": "17.0"
         }
       ]
