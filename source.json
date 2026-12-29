@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.111",
-      "versionDate": "2026-12-28T23:54:19Z",
-      "versionDescription": "v2.0.111-b111: Samakan jarak vertikal kartu dompet ke sheet Ringkasan Keuangan & treemap dengan PWA (38pt).",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.111-b111/uRP.ipa",
-      "size": 6938290,
+      "version": "2.0.112",
+      "versionDate": "2026-12-29T00:06:24Z",
+      "versionDescription": "v2.0.112-b112: Polish proporsi Home (header->kartu 16pt, kartu->sheet 28pt, hero spacing 10pt, padding vertikal/horizontal treemap rapi tanpa terpotong).",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.112-b112/uRP.ipa",
+      "size": 6939656,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.112",
+          "buildVersion": "112",
+          "date": "2026-12-29T00:06:24Z",
+          "localizedDescription": "v2.0.112-b112: Polish proporsi Home (header->kartu 16pt, kartu->sheet 28pt, hero spacing 10pt, padding vertikal/horizontal treemap rapi tanpa terpotong).",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.112-b112/uRP.ipa",
+          "size": 6939656,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.111",
           "buildVersion": "111",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.103 — Struk Bulanan pas 1 layar (tanpa scroll) + maskot ekspresif 5 mood sesuai kondisi keuangan",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.103-b103/uRP.ipa",
           "size": 6871537,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.102",
-          "buildVersion": "102",
-          "date": "2026-12-28T03:07:18Z",
-          "localizedDescription": "v2.0.102 — Struk Bulanan 100% totalitas (maskot uRP, persona, QTY/%, sorotan catatan, ringkasan lengkap, stempel TERCATAT)",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.102-b102/uRP.ipa",
-          "size": 6865354,
           "minOSVersion": "17.0"
         }
       ]
