@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.112",
-      "versionDate": "2026-12-29T00:06:24Z",
-      "versionDescription": "v2.0.112-b112: Polish proporsi Home (header->kartu 16pt, kartu->sheet 28pt, hero spacing 10pt, padding vertikal/horizontal treemap rapi tanpa terpotong).",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.112-b112/uRP.ipa",
-      "size": 6939656,
+      "version": "2.0.113",
+      "versionDate": "2026-12-29T00:41:07Z",
+      "versionDescription": "v2.0.113-b113: Onboarding Interview 6 langkah dengan morph maskot, 34 dompet Indonesia + skin kartu, 30 kategori + custom ketik, 12 tagihan rutin, dan limitasi bulanan per kategori.",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.113-b113/uRP.ipa",
+      "size": 7173003,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.113",
+          "buildVersion": "113",
+          "date": "2026-12-29T00:41:07Z",
+          "localizedDescription": "v2.0.113-b113: Onboarding Interview 6 langkah dengan morph maskot, 34 dompet Indonesia + skin kartu, 30 kategori + custom ketik, 12 tagihan rutin, dan limitasi bulanan per kategori.",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.113-b113/uRP.ipa",
+          "size": 7173003,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.112",
           "buildVersion": "112",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.104 — Maskot struk 100% bentuk asli uRP (Ivory-Blue Card-Sleeve) dengan 5 ekspresi resmi",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.104-b104/uRP.ipa",
           "size": 6872802,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.103",
-          "buildVersion": "103",
-          "date": "2026-12-28T05:48:06Z",
-          "localizedDescription": "v2.0.103 — Struk Bulanan pas 1 layar (tanpa scroll) + maskot ekspresif 5 mood sesuai kondisi keuangan",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.103-b103/uRP.ipa",
-          "size": 6871537,
           "minOSVersion": "17.0"
         }
       ]
