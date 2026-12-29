@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.114",
-      "versionDate": "2026-12-29T00:45:29Z",
-      "versionDescription": "v2.0.114-b114: Upgrade morph maskot onboarding Worthful-style (tengah 84pt Step 1 -> kiri atas 54pt Step 2-5 -> tengah 78pt .payday Step 6) dengan idle float & kedip natural.",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.114-b114/uRP.ipa",
-      "size": 7178521,
+      "version": "2.0.115",
+      "versionDate": "2026-12-29T00:50:56Z",
+      "versionDescription": "v2.0.115-b115: Redesign total Onboarding Interview dengan UI/UX Pro Max, Unslop, Apple Design, Emil Design Eng (live hero wallet card, progressive disclosure 4-tab, theme swatches visual, format Rupiah rapi, reduced-motion).",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.115-b115/uRP.ipa",
+      "size": 7238432,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.115",
+          "buildVersion": "115",
+          "date": "2026-12-29T00:50:56Z",
+          "localizedDescription": "v2.0.115-b115: Redesign total Onboarding Interview dengan UI/UX Pro Max, Unslop, Apple Design, Emil Design Eng (live hero wallet card, progressive disclosure 4-tab, theme swatches visual, format Rupiah rapi, reduced-motion).",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.115-b115/uRP.ipa",
+          "size": 7238432,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.114",
           "buildVersion": "114",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.106 — Struk Bulanan tampilkan Dompet Teraktif + audio printer thermal lebih jelas & realistis",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.106-b106/uRP.ipa",
           "size": 6880430,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.105",
-          "buildVersion": "105",
-          "date": "2026-12-28T05:54:53Z",
-          "localizedDescription": "v2.0.105 — Animasi struk keluar lebih halus 120Hz + suara printer thermal, sobek kertas & stempel",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.105-b105/uRP.ipa",
-          "size": 6877167,
           "minOSVersion": "17.0"
         }
       ]
