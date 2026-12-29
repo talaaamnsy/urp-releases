@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.118",
-      "versionDate": "2026-12-29T01:34:00Z",
-      "versionDescription": "v2.0.118-b118: Maskot onboarding selektif ala Worthful (hanya tampil di Step 1, Step 3 ngintip di atas kartu, dan Step 6 finale; Step 2, 4, 5 bersih fokus ke pilihan).",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.118-b118/uRP.ipa",
-      "size": 7200227,
+      "version": "2.0.119",
+      "versionDate": "2026-12-29T01:42:05Z",
+      "versionDescription": "v2.0.119-b119: Onboarding Pure Apple Editorial Typography (buang glow, floating pills, dashed borders, nested cards, & animasi kartun; diganti hierarki 34pt kiri-rata, hairline 0.5pt, underlined tabs, & tabular numerals).",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.119-b119/uRP.ipa",
+      "size": 7149772,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.119",
+          "buildVersion": "119",
+          "date": "2026-12-29T01:42:05Z",
+          "localizedDescription": "v2.0.119-b119: Onboarding Pure Apple Editorial Typography (buang glow, floating pills, dashed borders, nested cards, & animasi kartun; diganti hierarki 34pt kiri-rata, hairline 0.5pt, underlined tabs, & tabular numerals).",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.119-b119/uRP.ipa",
+          "size": 7149772,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.118",
           "buildVersion": "118",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.110-b110: Deteksi diskon/ongkir/pajak/biaya + rekonsiliasi prorata Harga Bersih vs Harga Asli, dan semua foto/kamera struk otomatis buka Konfirmasi Struk (tidak masuk input manual).",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.110-b110/uRP.ipa",
           "size": 6938293,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.109",
-          "buildVersion": "109",
-          "date": "2026-12-28T23:37:15Z",
-          "localizedDescription": "v2.0.109-b109: AI belajar kategori dari koreksi struk (on-device SQLite), URPFrostedMenu seragam di form struk/manual & long-press transaksi (Edit/Duplikat/Hapus), dan versi aplikasi dinamis di Pengaturan.",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.109-b109/uRP.ipa",
-          "size": 6914508,
           "minOSVersion": "17.0"
         }
       ]
