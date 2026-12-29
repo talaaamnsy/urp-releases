@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.115",
-      "versionDate": "2026-12-29T00:50:56Z",
-      "versionDescription": "v2.0.115-b115: Redesign total Onboarding Interview dengan UI/UX Pro Max, Unslop, Apple Design, Emil Design Eng (live hero wallet card, progressive disclosure 4-tab, theme swatches visual, format Rupiah rapi, reduced-motion).",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.115-b115/uRP.ipa",
-      "size": 7238432,
+      "version": "2.0.116",
+      "versionDate": "2026-12-29T00:57:24Z",
+      "versionDescription": "v2.0.116-b116: Onboarding Interview versi Apple HIG murni (OLED black, iOS Inset Grouped tanpa stroke border, native wheel & segmented picker, Apple Wallet hero + circular skin dots, Display & Brightness theme preview, slider limit sheet).",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.116-b116/uRP.ipa",
+      "size": 7213608,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.116",
+          "buildVersion": "116",
+          "date": "2026-12-29T00:57:24Z",
+          "localizedDescription": "v2.0.116-b116: Onboarding Interview versi Apple HIG murni (OLED black, iOS Inset Grouped tanpa stroke border, native wheel & segmented picker, Apple Wallet hero + circular skin dots, Display & Brightness theme preview, slider limit sheet).",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.116-b116/uRP.ipa",
+          "size": 7213608,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.115",
           "buildVersion": "115",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.107 — Audio struk diperhalus (soft ASMR paper glide, sobek lembut & stempel halus)",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.107-b107/uRP.ipa",
           "size": 6879799,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.106",
-          "buildVersion": "106",
-          "date": "2026-12-28T05:59:56Z",
-          "localizedDescription": "v2.0.106 — Struk Bulanan tampilkan Dompet Teraktif + audio printer thermal lebih jelas & realistis",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.106-b106/uRP.ipa",
-          "size": 6880430,
           "minOSVersion": "17.0"
         }
       ]
