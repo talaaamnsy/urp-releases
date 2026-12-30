@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.121",
-      "versionDate": "2026-12-30T01:30:42Z",
-      "versionDescription": "v2.0.121-b121: Animasi foto struk melebur vortex 120Hz adaptif sesuai foto -> transisi ke Konfirmasi Struk",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.121-b121/uRP.ipa",
-      "size": 7214901,
+      "version": "2.0.122",
+      "versionDate": "2026-12-30T01:37:15Z",
+      "versionDescription": "v2.0.122-b122: Exact 7-phase receipt vortex (laser sweep, jagged tear, 110 woven silk strands, split-contrast pill, anamorphic flare, starburst shockwave, white flash -> Konfirmasi Struk)",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.122-b122/uRP.ipa",
+      "size": 7235696,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.122",
+          "buildVersion": "122",
+          "date": "2026-12-30T01:37:15Z",
+          "localizedDescription": "v2.0.122-b122: Exact 7-phase receipt vortex (laser sweep, jagged tear, 110 woven silk strands, split-contrast pill, anamorphic flare, starburst shockwave, white flash -> Konfirmasi Struk)",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.122-b122/uRP.ipa",
+          "size": 7235696,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.121",
           "buildVersion": "121",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.113-b113: Onboarding Interview 6 langkah dengan morph maskot, 34 dompet Indonesia + skin kartu, 30 kategori + custom ketik, 12 tagihan rutin, dan limitasi bulanan per kategori.",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.113-b113/uRP.ipa",
           "size": 7173003,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.112",
-          "buildVersion": "112",
-          "date": "2026-12-29T00:06:24Z",
-          "localizedDescription": "v2.0.112-b112: Polish proporsi Home (header->kartu 16pt, kartu->sheet 28pt, hero spacing 10pt, padding vertikal/horizontal treemap rapi tanpa terpotong).",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.112-b112/uRP.ipa",
-          "size": 6939656,
           "minOSVersion": "17.0"
         }
       ]
