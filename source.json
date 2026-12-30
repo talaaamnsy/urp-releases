@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.122",
-      "versionDate": "2026-12-30T01:37:15Z",
-      "versionDescription": "v2.0.122-b122: Exact 7-phase receipt vortex (laser sweep, jagged tear, 110 woven silk strands, split-contrast pill, anamorphic flare, starburst shockwave, white flash -> Konfirmasi Struk)",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.122-b122/uRP.ipa",
-      "size": 7235696,
+      "version": "2.0.123",
+      "versionDate": "2026-12-30T01:51:37Z",
+      "versionDescription": "v2.0.123-b123: Exact 1:1 3D floating preview + unfold -> laser sweep -> jagged tear -> 110 woven silk vortex -> starburst god-rays & shockwave -> white flash -> Konfirmasi Struk",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.123-b123/uRP.ipa",
+      "size": 7237189,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.123",
+          "buildVersion": "123",
+          "date": "2026-12-30T01:51:37Z",
+          "localizedDescription": "v2.0.123-b123: Exact 1:1 3D floating preview + unfold -> laser sweep -> jagged tear -> 110 woven silk vortex -> starburst god-rays & shockwave -> white flash -> Konfirmasi Struk",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.123-b123/uRP.ipa",
+          "size": 7237189,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.122",
           "buildVersion": "122",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.114-b114: Upgrade morph maskot onboarding Worthful-style (tengah 84pt Step 1 -> kiri atas 54pt Step 2-5 -> tengah 78pt .payday Step 6) dengan idle float & kedip natural.",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.114-b114/uRP.ipa",
           "size": 7178521,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.113",
-          "buildVersion": "113",
-          "date": "2026-12-29T00:41:07Z",
-          "localizedDescription": "v2.0.113-b113: Onboarding Interview 6 langkah dengan morph maskot, 34 dompet Indonesia + skin kartu, 30 kategori + custom ketik, 12 tagihan rutin, dan limitasi bulanan per kategori.",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.113-b113/uRP.ipa",
-          "size": 7173003,
           "minOSVersion": "17.0"
         }
       ]
