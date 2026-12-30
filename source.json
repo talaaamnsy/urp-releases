@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.125",
-      "versionDate": "2026-12-30T02:10:59Z",
-      "versionDescription": "v2.0.125-b125: Redesign Konfirmasi Struk ke Apple/Worthful editorial (buang nested cards, pill chips, border tebal, & duplikasi total)",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.125-b125/uRP.ipa",
-      "size": 7241586,
+      "version": "2.0.126",
+      "versionDate": "2026-12-30T02:27:24Z",
+      "versionDescription": "v2.0.126-b126: Tombol Simpan configurable (Geser/Slide vs Tap) + interactive live preview di Settings + fix fallback kategori Lainnya",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.126-b126/uRP.ipa",
+      "size": 7307031,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.126",
+          "buildVersion": "126",
+          "date": "2026-12-30T02:27:24Z",
+          "localizedDescription": "v2.0.126-b126: Tombol Simpan configurable (Geser/Slide vs Tap) + interactive live preview di Settings + fix fallback kategori Lainnya",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.126-b126/uRP.ipa",
+          "size": 7307031,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.125",
           "buildVersion": "125",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.117-b117: Onboarding Interview Worthful Editorial (1 fokus per layar lega, monochrome obsidian + white pill CTA, maskot squash-and-stretch ngintip di atas hero card, floating frosted pills).",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.117-b117/uRP.ipa",
           "size": 7200817,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.116",
-          "buildVersion": "116",
-          "date": "2026-12-29T00:57:24Z",
-          "localizedDescription": "v2.0.116-b116: Onboarding Interview versi Apple HIG murni (OLED black, iOS Inset Grouped tanpa stroke border, native wheel & segmented picker, Apple Wallet hero + circular skin dots, Display & Brightness theme preview, slider limit sheet).",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.116-b116/uRP.ipa",
-          "size": 7213608,
           "minOSVersion": "17.0"
         }
       ]
