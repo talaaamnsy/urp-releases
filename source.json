@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.119",
-      "versionDate": "2026-12-29T01:42:05Z",
-      "versionDescription": "v2.0.119-b119: Onboarding Pure Apple Editorial Typography (buang glow, floating pills, dashed borders, nested cards, & animasi kartun; diganti hierarki 34pt kiri-rata, hairline 0.5pt, underlined tabs, & tabular numerals).",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.119-b119/uRP.ipa",
-      "size": 7149772,
+      "version": "2.0.120",
+      "versionDate": "2026-12-30T00:20:11Z",
+      "versionDescription": "v2.0.120-b120: Animasi ganti tema Circular Radial Reveal 120Hz ala @ofuqlabs (mekar tajam dari titik tombol Dark/White/Cream/Sistem, interruptible, patuh Reduce Motion).",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.120-b120/uRP.ipa",
+      "size": 7171304,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.120",
+          "buildVersion": "120",
+          "date": "2026-12-30T00:20:11Z",
+          "localizedDescription": "v2.0.120-b120: Animasi ganti tema Circular Radial Reveal 120Hz ala @ofuqlabs (mekar tajam dari titik tombol Dark/White/Cream/Sistem, interruptible, patuh Reduce Motion).",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.120-b120/uRP.ipa",
+          "size": 7171304,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.119",
           "buildVersion": "119",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.111-b111: Samakan jarak vertikal kartu dompet ke sheet Ringkasan Keuangan & treemap dengan PWA (38pt).",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.111-b111/uRP.ipa",
           "size": 6938290,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.110",
-          "buildVersion": "110",
-          "date": "2026-12-28T23:48:31Z",
-          "localizedDescription": "v2.0.110-b110: Deteksi diskon/ongkir/pajak/biaya + rekonsiliasi prorata Harga Bersih vs Harga Asli, dan semua foto/kamera struk otomatis buka Konfirmasi Struk (tidak masuk input manual).",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.110-b110/uRP.ipa",
-          "size": 6938293,
           "minOSVersion": "17.0"
         }
       ]
