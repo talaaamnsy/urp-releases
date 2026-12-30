@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.130",
-      "versionDate": "2026-12-30T03:49:21Z",
-      "versionDescription": "v2.0.130-b130: FAB 3-option frosted menu (Foto Struk/Galeri, Ketik Cepat, Catat Manual), zero-form Ketik Cepat + Perlu Review queue, and per-type category memory on receipt tab switch",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.130-b130/uRP.ipa",
-      "size": 7447014,
+      "version": "2.0.131",
+      "versionDate": "2026-12-30T03:57:09Z",
+      "versionDescription": "v2.0.131-b131: No top pull-down bounce across main tabs, FAB 3-option frosted menu, zero-form Ketik Cepat + Perlu Review queue, and per-type category memory",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.131-b131/uRP.ipa",
+      "size": 7457883,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.131",
+          "buildVersion": "131",
+          "date": "2026-12-30T03:57:09Z",
+          "localizedDescription": "v2.0.131-b131: No top pull-down bounce across main tabs, FAB 3-option frosted menu, zero-form Ketik Cepat + Perlu Review queue, and per-type category memory",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.131-b131/uRP.ipa",
+          "size": 7457883,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.130",
           "buildVersion": "130",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.122-b122: Exact 7-phase receipt vortex (laser sweep, jagged tear, 110 woven silk strands, split-contrast pill, anamorphic flare, starburst shockwave, white flash -> Konfirmasi Struk)",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.122-b122/uRP.ipa",
           "size": 7235696,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.121",
-          "buildVersion": "121",
-          "date": "2026-12-30T01:30:42Z",
-          "localizedDescription": "v2.0.121-b121: Animasi foto struk melebur vortex 120Hz adaptif sesuai foto -> transisi ke Konfirmasi Struk",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.121-b121/uRP.ipa",
-          "size": 7214901,
           "minOSVersion": "17.0"
         }
       ]
