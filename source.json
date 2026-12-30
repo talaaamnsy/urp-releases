@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.127",
-      "versionDate": "2026-12-30T02:51:52Z",
-      "versionDescription": "v2.0.127-b127: Fix AI receipt endpoint (staging -> prod), kategori non-makanan (Belanja/Lainnya, bukan Makan & Minum), dan bersihin judul produk promo",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.127-b127/uRP.ipa",
-      "size": 7309432,
+      "version": "2.0.128",
+      "versionDate": "2026-12-30T02:54:08Z",
+      "versionDescription": "v2.0.128-b128: Input manual tetap sekali tap, tombol Geser hanya di Konfirmasi Struk & dinaikkan biar nyaman dijempol",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.128-b128/uRP.ipa",
+      "size": 7305633,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.128",
+          "buildVersion": "128",
+          "date": "2026-12-30T02:54:08Z",
+          "localizedDescription": "v2.0.128-b128: Input manual tetap sekali tap, tombol Geser hanya di Konfirmasi Struk & dinaikkan biar nyaman dijempol",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.128-b128/uRP.ipa",
+          "size": 7305633,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.127",
           "buildVersion": "127",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.119-b119: Onboarding Pure Apple Editorial Typography (buang glow, floating pills, dashed borders, nested cards, & animasi kartun; diganti hierarki 34pt kiri-rata, hairline 0.5pt, underlined tabs, & tabular numerals).",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.119-b119/uRP.ipa",
           "size": 7149772,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.118",
-          "buildVersion": "118",
-          "date": "2026-12-29T01:34:00Z",
-          "localizedDescription": "v2.0.118-b118: Maskot onboarding selektif ala Worthful (hanya tampil di Step 1, Step 3 ngintip di atas kartu, dan Step 6 finale; Step 2, 4, 5 bersih fokus ke pilihan).",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.118-b118/uRP.ipa",
-          "size": 7200227,
           "minOSVersion": "17.0"
         }
       ]
