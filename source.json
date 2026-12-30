@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.123",
-      "versionDate": "2026-12-30T01:51:37Z",
-      "versionDescription": "v2.0.123-b123: Exact 1:1 3D floating preview + unfold -> laser sweep -> jagged tear -> 110 woven silk vortex -> starburst god-rays & shockwave -> white flash -> Konfirmasi Struk",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.123-b123/uRP.ipa",
-      "size": 7237189,
+      "version": "2.0.124",
+      "versionDate": "2026-12-30T02:06:14Z",
+      "versionDescription": "v2.0.124-b124: Hapus flash putih -> ganti staggered rebuild/materialize animation tiap kartu Konfirmasi Struk",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.124-b124/uRP.ipa",
+      "size": 7251078,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.124",
+          "buildVersion": "124",
+          "date": "2026-12-30T02:06:14Z",
+          "localizedDescription": "v2.0.124-b124: Hapus flash putih -> ganti staggered rebuild/materialize animation tiap kartu Konfirmasi Struk",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.124-b124/uRP.ipa",
+          "size": 7251078,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.123",
           "buildVersion": "123",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.115-b115: Redesign total Onboarding Interview dengan UI/UX Pro Max, Unslop, Apple Design, Emil Design Eng (live hero wallet card, progressive disclosure 4-tab, theme swatches visual, format Rupiah rapi, reduced-motion).",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.115-b115/uRP.ipa",
           "size": 7238432,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.114",
-          "buildVersion": "114",
-          "date": "2026-12-29T00:45:29Z",
-          "localizedDescription": "v2.0.114-b114: Upgrade morph maskot onboarding Worthful-style (tengah 84pt Step 1 -> kiri atas 54pt Step 2-5 -> tengah 78pt .payday Step 6) dengan idle float & kedip natural.",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.114-b114/uRP.ipa",
-          "size": 7178521,
           "minOSVersion": "17.0"
         }
       ]
