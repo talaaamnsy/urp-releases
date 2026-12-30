@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.120",
-      "versionDate": "2026-12-30T00:20:11Z",
-      "versionDescription": "v2.0.120-b120: Animasi ganti tema Circular Radial Reveal 120Hz ala @ofuqlabs (mekar tajam dari titik tombol Dark/White/Cream/Sistem, interruptible, patuh Reduce Motion).",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.120-b120/uRP.ipa",
+      "version": "2.0.121",
+      "versionDate": "2026-12-30T01:28:47Z",
+      "versionDescription": "v2.0.121-b121: Animasi foto struk melebur vortex 120Hz adaptif sesuai foto -> transisi ke Konfirmasi Struk",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.121-b121/uRP.ipa",
       "size": 7171304,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.121",
+          "buildVersion": "121",
+          "date": "2026-12-30T01:28:47Z",
+          "localizedDescription": "v2.0.121-b121: Animasi foto struk melebur vortex 120Hz adaptif sesuai foto -> transisi ke Konfirmasi Struk",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.121-b121/uRP.ipa",
+          "size": 7171304,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.120",
           "buildVersion": "120",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.112-b112: Polish proporsi Home (header->kartu 16pt, kartu->sheet 28pt, hero spacing 10pt, padding vertikal/horizontal treemap rapi tanpa terpotong).",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.112-b112/uRP.ipa",
           "size": 6939656,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.111",
-          "buildVersion": "111",
-          "date": "2026-12-28T23:54:19Z",
-          "localizedDescription": "v2.0.111-b111: Samakan jarak vertikal kartu dompet ke sheet Ringkasan Keuangan & treemap dengan PWA (38pt).",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.111-b111/uRP.ipa",
-          "size": 6938290,
           "minOSVersion": "17.0"
         }
       ]
