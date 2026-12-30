@@ -14,13 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/talaaamnsy/urp-releases/main/icon.png",
       "tintColor": "141416",
       "category": "utilities",
-      "version": "2.0.129",
-      "versionDate": "2026-12-30T03:15:42Z",
-      "versionDescription": "v2.0.129-b129: Empty uncertain receipt category (mandatory manual pick), 100/100 offline parser fixes (year filter, transfer/TopUp, refund DANA, IPL), and CORD 10v10 benchmark fixes",
-      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.129-b129/uRP.ipa",
-      "size": 7328147,
+      "version": "2.0.130",
+      "versionDate": "2026-12-30T03:49:21Z",
+      "versionDescription": "v2.0.130-b130: FAB 3-option frosted menu (Foto Struk/Galeri, Ketik Cepat, Catat Manual), zero-form Ketik Cepat + Perlu Review queue, and per-type category memory on receipt tab switch",
+      "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.130-b130/uRP.ipa",
+      "size": 7447014,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.0.130",
+          "buildVersion": "130",
+          "date": "2026-12-30T03:49:21Z",
+          "localizedDescription": "v2.0.130-b130: FAB 3-option frosted menu (Foto Struk/Galeri, Ketik Cepat, Catat Manual), zero-form Ketik Cepat + Perlu Review queue, and per-type category memory on receipt tab switch",
+          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.130-b130/uRP.ipa",
+          "size": 7447014,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.129",
           "buildVersion": "129",
@@ -100,15 +109,6 @@
           "localizedDescription": "v2.0.121-b121: Animasi foto struk melebur vortex 120Hz adaptif sesuai foto -> transisi ke Konfirmasi Struk",
           "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.121-b121/uRP.ipa",
           "size": 7214901,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.120",
-          "buildVersion": "120",
-          "date": "2026-12-30T00:20:11Z",
-          "localizedDescription": "v2.0.120-b120: Animasi ganti tema Circular Radial Reveal 120Hz ala @ofuqlabs (mekar tajam dari titik tombol Dark/White/Cream/Sistem, interruptible, patuh Reduce Motion).",
-          "downloadURL": "https://github.com/talaaamnsy/urp-releases/releases/download/v2.0.120-b120/uRP.ipa",
-          "size": 7171304,
           "minOSVersion": "17.0"
         }
       ]
